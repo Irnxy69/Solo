@@ -1,0 +1,16 @@
+node_modules
+build
+dist
+.git
+.trae
+.log
+uploads/
+temp/
+.next/
+*.log
+*.db
+*.db-journal
+test-auth.js
+test.txt
+cookies.txt
+tsconfig.tsbuildinfo
